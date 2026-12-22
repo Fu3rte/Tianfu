@@ -1,0 +1,4 @@
+﻿tmp/
+Tianfu/build/
+Tianfu/WebContent/WEB-INF/classes/
+*.log

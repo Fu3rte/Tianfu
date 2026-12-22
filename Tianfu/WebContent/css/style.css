@@ -1,0 +1,314 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 12px;
+	background: #ffffff;
+	color: #000000;
+	font-family: Arial, "Microsoft YaHei", sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.card {
+	width: 100%;
+	max-width: 760px;
+	margin: 12px auto;
+	padding: 12px;
+	border: 1px solid #cccccc;
+}
+
+.card.wide {
+	max-width: 1000px;
+}
+
+h1 {
+	margin: 0 0 8px;
+	font-size: 18px;
+	font-weight: normal;
+}
+
+.hint {
+	margin: 0 0 8px;
+	color: #555555;
+	font-size: 12px;
+}
+
+.msg {
+	margin-bottom: 8px;
+	padding: 4px 8px;
+	border: 1px solid #999999;
+}
+
+.msg.error {
+	color: #b00000;
+	border-color: #b00000;
+}
+
+.msg.ok {
+	color: #006600;
+	border-color: #006600;
+}
+
+.row {
+	display: flex;
+	align-items: flex-start;
+	margin-bottom: 6px;
+}
+
+.row label {
+	width: 110px;
+	flex: none;
+	padding-top: 3px;
+}
+
+.row input,
+.row select,
+.row textarea {
+	padding: 3px;
+	border: 1px solid #999999;
+	font-family: inherit;
+	font-size: 14px;
+}
+
+.row input,
+.row select {
+	width: 220px;
+}
+
+.row textarea {
+	width: 420px;
+	min-height: 80px;
+}
+
+.row .readonly {
+	padding-top: 3px;
+}
+
+.row.actions {
+	padding-left: 110px;
+}
+
+.tip {
+	flex: 1;
+	min-width: 0;
+	margin-left: 8px;
+	padding-top: 3px;
+	color: #b00000;
+	font-size: 12px;
+}
+
+.tip.ok {
+	color: #006600;
+}
+
+button {
+	padding: 3px 10px;
+	background: #eeeeee;
+	color: #000000;
+	border: 1px solid #888888;
+	font-family: inherit;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.btn-small {
+	padding: 1px 6px;
+	font-size: 12px;
+}
+
+.btn-danger {
+	color: #b00000;
+	border-color: #b00000;
+}
+
+.link {
+	margin-left: 8px;
+}
+
+.topbar {
+	display: flex;
+	justify-content: space-between;
+	max-width: 1000px;
+	margin: 0 auto 8px;
+	padding-bottom: 4px;
+	border-bottom: 1px solid #999999;
+	font-size: 12px;
+}
+
+.topbar-links {
+	white-space: nowrap;
+}
+
+.topbar .link {
+	margin-left: 8px;
+}
+
+table.info,
+table.list {
+	width: 100%;
+	margin: 8px 0;
+	border-collapse: collapse;
+	font-size: 13px;
+}
+
+table.info td,
+table.list th,
+table.list td {
+	padding: 4px 6px;
+	border: 1px solid #999999;
+	text-align: left;
+	vertical-align: middle;
+}
+
+table.info td.k {
+	width: 110px;
+	color: #555555;
+}
+
+table.list th {
+	background: #eeeeee;
+	font-weight: normal;
+}
+
+table.list td.ops {
+	white-space: nowrap;
+}
+
+table.list td.ops .link {
+	margin-left: 0;
+	margin-right: 6px;
+}
+
+table.list td.empty {
+	color: #555555;
+	text-align: center;
+}
+
+.inline-form {
+	display: inline;
+	margin: 0;
+	padding: 0;
+}
+
+.search-form {
+	margin: 8px 0;
+}
+
+.search-form label {
+	margin-right: 8px;
+}
+
+.search-form input,
+.search-form select {
+	padding: 2px;
+	border: 1px solid #999999;
+	font-family: inherit;
+	font-size: 13px;
+}
+
+.menu {
+	margin-top: 8px;
+	padding-top: 4px;
+	border-top: 1px solid #999999;
+}
+
+.menu a {
+	margin-right: 12px;
+}
+
+.home-grid {
+	margin: 8px 0;
+}
+
+.home-item {
+	display: block;
+	margin: 4px 0;
+	padding: 6px;
+	border: 1px solid #999999;
+	color: #000000;
+	text-decoration: none;
+}
+
+.home-item b {
+	display: block;
+}
+
+.home-item span {
+	display: block;
+	color: #555555;
+	font-size: 12px;
+}
+
+.profit-panel {
+	margin: 14px 0;
+	padding: 10px;
+	border: 1px solid #999999;
+}
+
+.profit-panel h2 {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.profit-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.profit-item {
+	flex: 1 1 140px;
+	padding: 8px;
+	border: 1px solid #999999;
+}
+
+.profit-item span {
+	display: block;
+	color: #555555;
+	font-size: 12px;
+}
+
+.profit-item b {
+	display: block;
+	margin-top: 4px;
+	font-size: 16px;
+}
+
+.footer {
+	max-width: 1000px;
+	margin: 12px auto 0;
+	padding-top: 4px;
+	border-top: 1px solid #999999;
+	color: #555555;
+	font-size: 12px;
+	text-align: center;
+}
+
+@media (max-width: 700px) {
+	.row {
+		display: block;
+	}
+
+	.row label {
+		display: block;
+		width: auto;
+		padding-bottom: 2px;
+	}
+
+	.row.actions {
+		padding-left: 0;
+	}
+
+	.row input,
+	.row select,
+	.row textarea {
+		width: 100%;
+	}
+
+	.topbar {
+		display: block;
+	}
+}
