@@ -42,19 +42,27 @@
 		</div>
 		<div class="row">
 			<label for="region">区域</label>
-			<input type="text" id="region" name="region" value="<%=s.getRegion() == null ? "" : s.getRegion()%>" maxlength="50">
+			<input type="text" id="region" name="region" value="<%=s.getRegion() == null ? "" : s.getRegion()%>" maxlength="50"
+				onblur="checkRequiredField('region', 'tipRegion', '区域')">
+			<span class="tip" id="tipRegion"><%= "region".equals(errorField) ? (error) : "" %></span>
 		</div>
 		<div class="row">
 			<label for="address">地址</label>
-			<input type="text" id="address" name="address" value="<%=s.getAddress() == null ? "" : s.getAddress()%>" maxlength="200">
+			<input type="text" id="address" name="address" value="<%=s.getAddress() == null ? "" : s.getAddress()%>" maxlength="200"
+				onblur="checkRequiredField('address', 'tipAddress', '地址')">
+			<span class="tip" id="tipAddress"><%= "address".equals(errorField) ? (error) : "" %></span>
 		</div>
 		<div class="row">
 			<label for="contact">联系人</label>
-			<input type="text" id="contact" name="contact" value="<%=s.getContact() == null ? "" : s.getContact()%>" maxlength="50">
+			<input type="text" id="contact" name="contact" value="<%=s.getContact() == null ? "" : s.getContact()%>" maxlength="50"
+				onblur="checkRequiredField('contact', 'tipContact', '联系人')">
+			<span class="tip" id="tipContact"><%= "contact".equals(errorField) ? (error) : "" %></span>
 		</div>
 		<div class="row">
 			<label for="phone">电话</label>
-			<input type="text" id="phone" name="phone" value="<%=s.getPhone() == null ? "" : s.getPhone()%>" maxlength="20">
+			<input type="text" id="phone" name="phone" value="<%=s.getPhone() == null ? "" : s.getPhone()%>" maxlength="20"
+				onblur="checkRequiredField('phone', 'tipPhone', '联系电话')">
+			<span class="tip" id="tipPhone"><%= "phone".equals(errorField) ? (error) : "" %></span>
 		</div>
 		<div class="row actions">
 			<button type="submit">保 存</button>

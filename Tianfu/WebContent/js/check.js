@@ -102,7 +102,7 @@ function checkLogin() {
 
 
 function focusFirstError() {
-	var ids = ["username", "password", "name", "phone", "email"];
+	var ids = ["username", "password", "name", "region", "address", "contact", "phone", "email"];
 	for (var i = 0; i < ids.length; i++) {
 		var tipId = "tip" + ids[i].charAt(0).toUpperCase() + ids[i].substring(1);
 		var tip = document.getElementById(tipId);
@@ -437,12 +437,23 @@ function checkSupplierForm() {
 }
 
 function checkStoreForm() {
-	var name = document.getElementById("name");
-	if (name != null && trim(name.value) == "") {
-		showTip("tipName", "请输入门店名称", false);
-		return false;
+	var ok = true;
+	var fields = [
+		["name", "tipName", "门店名称"],
+		["region", "tipRegion", "区域"],
+		["address", "tipAddress", "地址"],
+		["contact", "tipContact", "联系人"],
+		["phone", "tipPhone", "联系电话"]
+	];
+	for (var i = 0; i < fields.length; i++) {
+		if (!checkRequiredField(fields[i][0], fields[i][1], fields[i][2])) {
+			ok = false;
+		}
 	}
-	return true;
+	if (!ok) {
+		focusFirstError();
+	}
+	return ok;
 }
 
 function checkQuantityForm(quantityId, tipId) {

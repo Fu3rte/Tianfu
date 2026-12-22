@@ -500,10 +500,22 @@ public class MasterService {
 		if (s.getName() == null || s.getName().trim().isEmpty() || s.getName().trim().length() > 100) {
 			throw new BusinessException("name", "门店名称不能为空且不能超过100个字符");
 		}
+		if (s.getRegion() == null || s.getRegion().trim().isEmpty() || s.getRegion().trim().length() > 50) {
+			throw new BusinessException("region", "区域不能为空且不能超过50个字符");
+		}
+		if (s.getAddress() == null || s.getAddress().trim().isEmpty() || s.getAddress().trim().length() > 200) {
+			throw new BusinessException("address", "地址不能为空且不能超过200个字符");
+		}
+		if (s.getContact() == null || s.getContact().trim().isEmpty() || s.getContact().trim().length() > 50) {
+			throw new BusinessException("contact", "联系人不能为空且不能超过50个字符");
+		}
+		if (s.getPhone() == null || s.getPhone().trim().isEmpty() || s.getPhone().trim().length() > 20) {
+			throw new BusinessException("phone", "联系电话不能为空且不能超过20个字符");
+		}
 		s.setName(s.getName().trim());
-		s.setRegion(s.getRegion() == null ? "" : s.getRegion().trim());
-		s.setAddress(s.getAddress() == null ? "" : s.getAddress().trim());
-		s.setContact(s.getContact() == null ? "" : s.getContact().trim());
-		s.setPhone(s.getPhone() == null ? "" : s.getPhone().trim());
+		s.setRegion(s.getRegion().trim());
+		s.setAddress(s.getAddress().trim());
+		s.setContact(s.getContact().trim());
+		s.setPhone(s.getPhone().trim());
 	}
 }
